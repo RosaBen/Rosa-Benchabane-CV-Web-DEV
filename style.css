@@ -1,0 +1,169 @@
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+button,
+body {
+  font-family: Verdana, sans-serif;
+}
+
+.container {
+  width: 794px;
+  max-height: 1200px;
+  padding: 0 1rem;
+  margin: 0 auto;
+}
+
+main {
+  display: grid;
+  width: 100%;
+  max-width: 762px;
+  margin: 1rem auto 0.5rem;
+  grid-template-columns: 29% 1% 70%;
+  gap: 1rem;
+}
+
+.divider {
+  width: 3px;
+  background-color: #111cf2;
+  height: 1000px;
+}
+
+aside address,
+aside section,
+#main-experience section {
+  margin-bottom: 1.5rem;
+}
+
+/* typographie */
+
+h1 {
+  color: #111cf2;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+h2 {
+  color: #7f7f7f;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  border-bottom: 3px solid #111cf2;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+h3,
+h4 {
+  font-size: 0.95rem;
+}
+
+h4 {
+  font-style: italic;
+  font-weight: 300;
+}
+p,
+li,
+a {
+  list-style: none;
+  line-height: 1.5;
+  padding-bottom: 0.2rem;
+}
+
+p {
+  font-size: 0.9rem;
+}
+
+li,
+a {
+  font-size: 0.8rem;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+  cursor: pointer;
+}
+
+/* Header */
+
+header {
+  padding: 0.5rem 0;
+  width: 100%;
+  max-width: 762px;
+  margin: 0 auto;
+  border-bottom: 3px solid #111cf2;
+  text-transform: uppercase;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+/* left column */
+
+#dev-web {
+  margin-top: 0.5rem;
+}
+
+#dev-web li {
+  list-style: disc;
+  margin-left: 0.5rem;
+}
+
+#education li span {
+  margin-left: 1rem;
+}
+
+#download-resume {
+  background-color: #111cf2;
+  color: white;
+  padding: 0.5rem;
+  border-radius: 2rem;
+}
+
+/* right column */
+#main-experience {
+  width: 100%;
+  max-width: 500px;
+}
+
+#main-experience article {
+  margin-bottom: 1.2rem;
+}
+
+.article div {
+  margin-bottom: 0.8rem;
+}
+
+.article li {
+  list-style: disc;
+  margin-left: 1.5rem;
+  padding-bottom: 0.3rem;
+  font-size: 0.9rem;
+}
+
+/* Pour impression en pdf */
+
+@media print {
+  @page {
+    margin: 0;
+  }
+  body {
+    margin: 0;
+  }
+
+  .container {
+    width: 210mm;
+    height: 320mm;
+    padding: 0 2mm;
+    overflow: hidden;
+  }
+
+  #download-resume {
+    display: none;
+  }
+}
